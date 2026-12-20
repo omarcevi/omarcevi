@@ -23,6 +23,8 @@ Google Developer Expert, Cloud AI · GDG Istanbul co-organizer · Istanbul
 ## 🎤 Speaking
 
 <!-- SPEAKING:START -->
+**Next:** [Build a Voice Cooking Assistant with ADK](https://omarcevi.dev/workshops/voice-cooking-assistant/) · Virtual DevFest Türkiye 2026 · 20 December 2026 · workshop
+
 - [Retrieval Is All You Need (Almost)](https://gdg.community.dev/events/details/google-gdg-izmir-presents-devfest-izmir-2026/cohost-gdg-cloud-izmir) · DevFest İzmir 2026
 - [Finansal Verilerle Yapay Zekâyı Buluşturmak](https://omarcevi.dev/workshops/pytorch-finance-workshop/) · Işık IEEE Computer Society · workshop
 - [Build Your Coding Agent with Google ADK](https://omarcevi.dev/workshops/coding-agent-workshop/) · DevFest Kocaeli 2026 · workshop
